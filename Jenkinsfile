@@ -29,7 +29,7 @@ pipeline
             steps
             {
                 git 'https://github.com/IntelliqDevops/FunctionalTesting.git'
-                sh 'java -jar /var/lib/jenkins/workspace/scripted/testing.jar'
+                sh 'java -jar /var/lib/jenkins/workspace/dec1/testing.jar'
             }
         }
         stage('continous delivery')
